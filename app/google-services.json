@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "602122460278",
+    "project_id": "yapyap-432fb",
+    "storage_bucket": "yapyap-432fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602122460278:android:c4d600e0a1216a7015d357",
+        "android_client_info": {
+          "package_name": "com.example.yapyap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPapzTFaZLW-18bHVHqI9AscB1z8pfBFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
